@@ -1,6 +1,6 @@
 cask "flowatt" do
-  version "0.1.0"
-  sha256 "c80a37416b6ec8d1a27525eca9788afd9097bc16a89fca1ce45e729a35444292"
+  version "0.1.1"
+  sha256 "c1b895706216046b8f8c329a087fd46c3c56638c865929a750058a10f24da3b1"
 
   url "https://github.com/JasonG98/Flowatt/releases/download/v#{version}/Flowatt-#{version}.zip"
   name "Flowatt"
